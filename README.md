@@ -6,6 +6,8 @@
   <img alt="AI engineering interests" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Large+Language+Models+%7C+RAG;Agentic+AI+%7C+Reinforcement+Learning;LLM+Alignment+%26+Evaluation" />
 </p>
 
+<h3 align="center"><a href="https://jeshwanthkumarpayyavula.github.io/">View my portfolio</a></h3>
+
 ---
 
 ## 👨‍💻 About Me
