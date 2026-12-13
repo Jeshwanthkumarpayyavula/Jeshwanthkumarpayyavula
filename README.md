@@ -59,18 +59,19 @@
 
 ## 🚀 Featured Projects
 
-### AlignRAG — LLM Alignment and Agentic RAG
+### TicketPilot — Movie, Bus and Train Ticket Assistant
 
-**Status: Planned project**
+**In development · Private prototype**
 
-A proposed framework combining preference-based LLM alignment with intelligent retrieval and agentic workflows.
+TicketPilot turns a typed or spoken request into an editable ticket search. The prototype uses rule-based matching and sample listings, then stops at the final price for review.
 
-- Retrieval-augmented generation and human preference dataset creation
-- DPO-based model alignment and reward-based retrieval optimization
-- Agentic workflows using LangGraph
-- Hallucination and grounding evaluation, benchmarking and failure analysis
+- **Movies** — Find seats together in the middle rows, with the back row as a fallback.
+- **Buses** — Compare total fares across providers, including fees and taxes.
+- **Trains** — Filter by travel class and rank options by price or departure time.
 
-**Planned stack:** Python, PyTorch, Hugging Face, TRL, LangGraph, ChromaDB, Ragas, Unsloth.
+**Built with** HTML, CSS, JavaScript and the Web Speech API.
+
+**Next steps** — Use LangGraph to coordinate search agents, connect authorised booking APIs and use retrieval-augmented generation (RAG) to answer questions about cancellation and refund policies.
 
 ### Optimized Skin Cancer Detection
 
